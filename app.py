@@ -19,7 +19,7 @@ app.config['PERMANENT_SESSION_LIFETIME'] = timedelta(hours=8)
 try:
     init_db()
 except Exception as e:
-    print(f"⚠️ Warning: Could not initialize database on startup: {e}")
+    print(f"[WARNING] Could not initialize database on startup: {e}")
 
 # ==============================================================================
 # Helper Decorators for Authorization & Audit Logging
