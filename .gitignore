@@ -1,0 +1,16 @@
+# Environment & Secrets
+.env
+*.pem
+*.key
+
+# Python Virtual Environment & Cache
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
